@@ -11,7 +11,6 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect( new URL("/error", request.url) );  // redirect to google.com if time is after 12 PM
   }
 
-
   return NextResponse.next();                               // success
   
 }

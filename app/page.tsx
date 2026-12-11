@@ -8,7 +8,6 @@ import { redirect } from "next/navigation";
 
 export default function Home() {
 
-
   async function serverAction(formData:FormData){
       "use server";
 
@@ -35,11 +34,14 @@ export default function Home() {
             {/* <p>{process.version}</p> */}
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste reprehenderit ab illo, accusantium neque vero sunt est tempore atque laudantium aliquam placeat cupiditate debitis. Expedita eos tempore eius est possimus?</p>
             <hr />
+
+            <p>{process.version}</p>
+            <p>{process.env.API_KEY}</p>
           
 
-            {/* <Suspense fallback={<p>Loading...</p>}>
+            <Suspense fallback={<p>Loading...</p>}>
               <CarsAPI></CarsAPI>
-            </Suspense> */}
+            </Suspense>
 
             {/* <Loginform></Loginform> */}
 

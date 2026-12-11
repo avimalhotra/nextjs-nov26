@@ -1,4 +1,4 @@
-export default async function Course({params}){
+export default async function Course({params}:{params: {slug:string}}){
 
      const {slug} = await params;
      

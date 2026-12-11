@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+import { Inter } from "next/font/google";
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+});
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -8,8 +15,9 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  console.log(inter);
   return (
-    <html lang="en" className={`h-full antialiased`}>
+    <html lang="en" className={`h-full antialiased ${inter.className}`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

@@ -15,7 +15,7 @@ export default function Loginform(){
           
      }
 
-     function handleChange(e){
+     function handleChange(e:React.ChangeEvent<HTMLInputElement>){
           setForm({
                ...form,
                [e.target.name]: e.target.value,
